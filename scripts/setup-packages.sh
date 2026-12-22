@@ -57,6 +57,7 @@ CORE_PACMAN=(
   wl-clipboard
   zip
   zsh
+  gthumb
 )
 
 # Core AUR Packages
