@@ -18,9 +18,9 @@ Rectangle {
     visible: activeAvailable
     implicitWidth: visible ? (batteryRow.implicitWidth + 24) : 0
     implicitHeight: visible ? 40 : 0
-    radius: 8
+    radius: ThemeStyle.radius
     color: batteryMouseArea.containsMouse ? ThemeColors.bgButtonHover : ThemeColors.bgBase
-    border.width: 1
+    border.width: ThemeStyle.borderWidth
     border.color: ThemeColors.borderBase
 
     RowLayout {

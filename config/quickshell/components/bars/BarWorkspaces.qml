@@ -60,11 +60,11 @@ Rectangle {
     }
 
     implicitWidth: wsRow.implicitWidth + 16
-    implicitHeight: 40
+    implicitHeight: ThemeStyle.barHeight
     color: ThemeColors.bgBase
-    radius: 8
+    radius: ThemeStyle.radius
     border.color: ThemeColors.borderBase
-    border.width: 1
+    border.width: ThemeStyle.borderWidth
 
     RowLayout {
         id: wsRow

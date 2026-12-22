@@ -10,10 +10,10 @@ Rectangle {
     required property var volumePopup
 
     implicitWidth: volumeRow.implicitWidth + 24
-    implicitHeight: 40
-    radius: 8
+    implicitHeight: ThemeStyle.barHeight
+    radius: ThemeStyle.radius
     color: volumeMouseArea.containsMouse ? ThemeColors.bgButtonHover : ThemeColors.bgBase
-    border.width: 1
+    border.width: ThemeStyle.borderWidth
     border.color: ThemeColors.borderBase
 
     RowLayout {

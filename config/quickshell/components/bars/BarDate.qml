@@ -12,11 +12,11 @@ Rectangle {
 
     anchors.centerIn: parent
     implicitWidth: clockLayout.implicitWidth + 16
-    implicitHeight: 40
+    implicitHeight: ThemeStyle.barHeight
     color: clockMouseArea.containsMouse ? ThemeColors.bgButtonHover : ThemeColors.bgBase
-    radius: 8
+    radius: ThemeStyle.radius
     border.color: ThemeColors.borderBase
-    border.width: 1
+    border.width: ThemeStyle.borderWidth
 
     RowLayout {
         id: clockLayout

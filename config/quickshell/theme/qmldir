@@ -3,3 +3,4 @@ module theme
 singleton ThemeColors 1.0 ThemeColors.qml
 singleton ThemeFonts 1.0 ThemeFonts.qml
 singleton ThemeIcons 1.0 ThemeIcons.qml
+singleton ThemeStyle 1.0 ThemeStyle.qml

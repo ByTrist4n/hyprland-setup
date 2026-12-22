@@ -15,8 +15,8 @@ Rectangle {
     implicitWidth: recordLayout.implicitWidth + 16
     implicitHeight: 24
     color: isRecording ? ThemeColors.urgentSubtle : (isSharing ? ThemeColors.warningSubtle : ThemeColors.bgButtonHover)
-    radius: 8
-    border.width: 1
+    radius: ThemeStyle.radius
+    border.width: ThemeStyle.borderWidth
     border.color: isRecording ? ThemeColors.urgent : (isSharing ? ThemeColors.warning : ThemeColors.accentPrimary)
 
     RowLayout {

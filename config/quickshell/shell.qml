@@ -43,8 +43,8 @@ ShellRoot {
                 anchors.fill: parent
                 implicitHeight: barRow.implicitHeight + 16
                 color: ThemeColors.bgBaseStrong
-                radius: 16
-                border.width: 1
+                radius: ThemeStyle.designId === "90s" ? 0 : 16
+                border.width: ThemeStyle.borderWidth
                 border.color: ThemeColors.borderBase
 
                 RowLayout {
@@ -55,7 +55,7 @@ ShellRoot {
                     anchors.leftMargin: 8
                     anchors.rightMargin: 8
                     anchors.verticalCenter: parent.verticalCenter
-                    spacing: 8
+                    spacing: ThemeStyle.itemSpacing
 
                     BarWorkspaces {
                     }

@@ -13,11 +13,11 @@ Rectangle {
     property var settingPopup: null
 
     implicitWidth: settingRow.implicitWidth + 24
-    implicitHeight: 40
+    implicitHeight: ThemeStyle.barHeight
     color: settingMouseArea.containsMouse ? ThemeColors.bgButtonHover : ThemeColors.bgBase
-    radius: 8
+    radius: ThemeStyle.radius
     border.color: ThemeColors.borderBase
-    border.width: 1
+    border.width: ThemeStyle.borderWidth
 
     RowLayout {
         id: settingRow

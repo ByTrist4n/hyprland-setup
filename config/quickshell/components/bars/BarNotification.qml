@@ -11,10 +11,10 @@ Rectangle {
     required property var notificationCenter
 
     implicitWidth: 40
-    implicitHeight: 40
-    radius: 8
+    implicitHeight: ThemeStyle.barHeight
+    radius: ThemeStyle.radius
     color: notificationMouseArea.containsMouse ? ThemeColors.bgButtonHover : ThemeColors.bgBase
-    border.width: 1
+    border.width: ThemeStyle.borderWidth
     border.color: ThemeColors.borderBase
 
     UiText {

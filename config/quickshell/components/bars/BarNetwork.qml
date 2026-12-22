@@ -9,10 +9,10 @@ Rectangle {
     required property var networkPopup
 
     implicitWidth: networkRow.implicitWidth + 24
-    implicitHeight: 40
-    radius: 8
+    implicitHeight: ThemeStyle.barHeight
+    radius: ThemeStyle.radius
     color: networkMouseArea.containsMouse ? ThemeColors.bgButtonHover : ThemeColors.bgBase
-    border.width: 1
+    border.width: ThemeStyle.borderWidth
     border.color: ThemeColors.borderBase
 
     RowLayout {

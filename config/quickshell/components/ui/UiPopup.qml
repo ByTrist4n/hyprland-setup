@@ -47,8 +47,8 @@ PanelWindow {
         implicitHeight: Math.max(root.minHeight, innerItem.implicitHeight + 24)
         color: ThemeColors.bgBase
         border.color: ThemeColors.borderBase
-        border.width: 1
-        radius: 8
+        border.width: ThemeStyle.borderWidth
+        radius: ThemeStyle.popupRadius
         x: {
             let calculatedX = 16;
             if (0 < root.widgetX && 0 < root.widgetWidth) {

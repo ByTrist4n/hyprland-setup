@@ -45,6 +45,85 @@ UiPopup {
             color: ThemeColors.borderBase
         }
 
+        UiText {
+            text: "DESIGN"
+            color: ThemeColors.accentPrimary
+            font.pixelSize: ThemeFonts.sm
+            font.bold: true
+        }
+
+        RowLayout {
+            Layout.fillWidth: true
+
+            UiButton {
+                text: "Modern"
+                hasBorder: ThemeStyle.designId === "modern"
+                onClicked: ThemeStyle.designId = "modern"
+            }
+
+            UiButton {
+                text: "90s"
+                hasBorder: ThemeStyle.designId === "90s"
+                onClicked: ThemeStyle.designId = "90s"
+            }
+
+        }
+
+        Rectangle {
+            Layout.fillWidth: true
+            height: 1
+            color: ThemeColors.borderBase
+        }
+
+        UiText {
+            text: "COLOR PALETTE"
+            color: ThemeColors.accentPrimary
+            font.pixelSize: ThemeFonts.sm
+            font.bold: true
+        }
+
+        GridLayout {
+            Layout.fillWidth: true
+            columns: 2
+
+            UiButton {
+                text: "Pywal"
+                hasBorder: ThemeColors.paletteId === "pywal"
+                onClicked: ThemeColors.paletteId = "pywal"
+            }
+
+            UiButton {
+                text: "Catppuccin"
+                hasBorder: ThemeColors.paletteId === "catppuccin-mocha"
+                onClicked: ThemeColors.paletteId = "catppuccin-mocha"
+            }
+
+            UiButton {
+                text: "Nord"
+                hasBorder: ThemeColors.paletteId === "nord"
+                onClicked: ThemeColors.paletteId = "nord"
+            }
+
+            UiButton {
+                text: "Gruvbox"
+                hasBorder: ThemeColors.paletteId === "gruvbox-dark"
+                onClicked: ThemeColors.paletteId = "gruvbox-dark"
+            }
+
+            UiButton {
+                text: "Dracula"
+                hasBorder: ThemeColors.paletteId === "dracula"
+                onClicked: ThemeColors.paletteId = "dracula"
+            }
+
+        }
+
+        Rectangle {
+            Layout.fillWidth: true
+            height: 1
+            color: ThemeColors.borderBase
+        }
+
         // Section title for screen captures
         UiText {
             text: "Screen Capture"

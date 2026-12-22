@@ -27,7 +27,7 @@ Button {
         implicitWidth: 12
         implicitHeight: 12
         color: root.hovered ? root.bgHover : root.bgNormal
-        radius: 8
+        radius: ThemeStyle.radius
         border.width: root.hasBorder ? 1 : 0
         border.color: ThemeColors.borderBase
 
